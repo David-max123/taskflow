@@ -1,0 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap");
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "DM Sans", sans-serif;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+button {
+  font-weight: 600;
+}
+
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Manrope", sans-serif;
+}
+
+/* Better text selection */
+::selection {
+  background: rgba(37, 99, 235, 0.18);
+}
+
+/* TaskFlow design tokens */
+:root {
+  /* Brand */
+  --tf-accent: #2563eb;
+  --tf-accent-hover: #1d4ed8;
+  --tf-accent-soft: #eff6ff;
+
+  /* Light theme */
+  --tf-light-bg: #f4f7fb;
+  --tf-light-surface: #ffffff;
+  --tf-light-surface-soft: #f8fafc;
+  --tf-light-border: #e2e8f0;
+
+  --tf-light-text: #0f172a;
+  --tf-light-text-secondary: #334155;
+  --tf-light-muted: #64748b;
+  --tf-light-subtle: #94a3b8;
+
+  /* Dark theme */
+  --tf-dark-bg: #070d18;
+  --tf-dark-surface: #0f172a;
+  --tf-dark-surface-soft: #111827;
+  --tf-dark-border: #1e293b;
+
+  --tf-dark-text: #f8fafc;
+  --tf-dark-text-secondary: #cbd5e1;
+  --tf-dark-muted: #94a3b8;
+  --tf-dark-subtle: #64748b;
+}
